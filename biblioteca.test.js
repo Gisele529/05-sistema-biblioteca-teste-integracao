@@ -37,6 +37,8 @@ test("Verificando se esta buscando", () => {
     expect(resultadoNome.nome).toBe("O Livro")
     const resultadoCategoria = bibliotecaService.buscarLivroPorCategoria("suspense")
     expect(resultadoCategoria.categoria).toBe("suspense")
+    const resultadoLista = bibliotecaService.listarLivros();
+    expect(resultadoLista[0].nome).toBe('O Livro');
 })
 
 

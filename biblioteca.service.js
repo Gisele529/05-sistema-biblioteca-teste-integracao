@@ -23,7 +23,7 @@ function criarLivro(nome, autor, anoPublicacao, categoria) {
 }
 
 function listarLivros() {
-  return bibliotecaModel.buscarTodosOsLivros();
+  return bibliotecaModel.listarTodosLivros();
 }
 
 function buscarLivroPorNome(titulo) {
